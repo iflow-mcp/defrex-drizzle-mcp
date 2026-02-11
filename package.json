@@ -1,10 +1,10 @@
 {
-  "name": "drizzle-mcp",
+  "name": "@iflow-mcp/defrex-drizzle-mcp",
   "version": "1.0.0",
   "description": "A Model Context Protocol (MCP) server for Drizzle ORM database operations",
   "main": "dist/index.js",
   "bin": {
-    "drizzle-mcp": "dist/cli.js"
+    "iflow-mcp_defrex-drizzle-mcp": "dist/cli.js"
   },
   "type": "module",
   "scripts": {
